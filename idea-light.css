@@ -1,0 +1,70 @@
+/* IDEA Light: adapted for Typora from IntelliJ IDEA's Markdown preview metrics. */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #1e1f22;
+  --side-bar-bg-color: #f7f8fa;
+  --control-text-color: #6c707e;
+  --control-text-hover-color: #1e1f22;
+  --item-hover-bg-color: #e8ebf0;
+  --active-file-bg-color: #dce8fa;
+  --active-file-text-color: #1e1f22;
+  --primary-color: #3574f0;
+  --select-text-bg-color: #c8ddff;
+  --select-text-font-color: #1e1f22;
+  --window-border: 1px solid #dfe1e5;
+  --md-char-color: #8c8c8c;
+  --meta-content-color: #6c707e;
+  --monospace: "JetBrains Mono", Consolas, "Liberation Mono", Menlo, monospace;
+}
+html { font-size: 14px; }
+body {
+  color: var(--text-color);
+  background: var(--bg-color);
+  font-family: Helvetica, Arial, "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+#write { max-width: none; margin: 0 2em; padding: 0 0 4em; }
+#write > :first-child { margin-top: 0; }
+#write h1, #write h2, #write h3, #write h4, #write h5, #write h6 {
+  position: relative; margin-top: 1em; margin-bottom: 16px;
+  font-weight: bold; line-height: 1.4;
+}
+#write h1 { font-size: 2.2em; padding-top: .6em; }
+#write h2 { font-size: 1.8em; line-height: 1.2; padding-top: .6em; }
+#write h3 { font-size: 1.3em; line-height: 1; padding-top: .6em; }
+#write h4, #write h5, #write h6 { font-size: 1em; }
+#write p, #write blockquote, #write ul, #write ol, #write dl, #write table, #write pre { margin-top: 16px; margin-bottom: 16px; }
+#write ul, #write ol { padding-left: 2em; }
+#write li > p { margin-top: 0; margin-bottom: 0; }
+#write li > ul, #write li > ol { margin-top: 0; margin-bottom: 0; }
+a { color: #0066cc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+#write blockquote { padding: 10px 10px 10px 16px; border-left: 2px solid #a8adbd; border-radius: 0 3px 3px 0; background: #f5f6f7; color: #5a5d63; }
+#write blockquote > :first-child { margin-top: 0; }
+#write blockquote > :last-child { margin-bottom: 0; }
+#write hr { height: 1px; margin: 20px 0; border: 0; background: #dfe1e5; }
+#write table { width: 100%; border-collapse: collapse; border-spacing: 0; }
+#write table th, #write table td { padding: 6px 13px; border: 1px solid #dfe1e5; background: transparent; }
+#write table th { font-weight: bold; background: #f5f6f7; }
+#write img { max-width: 100%; }
+#write code, #write tt, #write kbd { font: .9em var(--monospace); padding: .2em .4em; border-radius: 3px; background: #f0f1f2; }
+#write pre.md-fences { padding: 16px; border-radius: 3px; background: #f5f6f7; font: .85em/1.45 var(--monospace); }
+#write pre.md-fences code { padding: 0; background: transparent; font-size: 100%; }
+.CodeMirror, .CodeMirror-scroll { background: #f5f6f7; color: #080808; font-family: var(--monospace); }
+.CodeMirror-gutters { background: #f5f6f7; border-right: 1px solid #dfe1e5; }
+.CodeMirror-linenumber { color: #8c8c8c; }
+.cm-s-inner .cm-comment { color: #8c8c8c; }
+.cm-s-inner .cm-keyword, .cm-s-inner .cm-operator { color: #0033b3; }
+.cm-s-inner .cm-string, .cm-s-inner .cm-string-2 { color: #067d17; }
+.cm-s-inner .cm-number, .cm-s-inner .cm-atom { color: #1750eb; }
+.cm-s-inner .cm-def, .cm-s-inner .cm-property { color: #00627a; }
+.cm-s-inner .cm-variable, .cm-s-inner .cm-variable-2 { color: #080808; }
+.cm-s-inner .cm-type, .cm-s-inner .cm-tag { color: #0033b3; }
+.cm-s-inner .cm-attribute { color: #00627a; }
+.cm-s-inner .cm-meta { color: #9e880d; }
+.cm-s-inner .cm-error { color: #c5221f; background: transparent; }
+#typora-sidebar { background: var(--side-bar-bg-color); color: var(--text-color); border-right: 1px solid #dfe1e5; }
+.file-list-item.active, .outline-item-active { background: var(--active-file-bg-color); }
+::selection { background: var(--select-text-bg-color); color: var(--select-text-font-color); }
