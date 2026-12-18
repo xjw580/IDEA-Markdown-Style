@@ -22,7 +22,7 @@ body {
   background: var(--bg-color);
   font-family: Helvetica, Arial, "Microsoft YaHei", sans-serif;
   font-size: 14px;
-  line-height: 1.6;
+  line-height: 1.45;
   overflow-wrap: break-word;
 }
 #write { max-width: none; margin: 0 2em; padding: 0 0 4em; }
@@ -35,25 +35,32 @@ body {
 #write h2 { font-size: 1.8em; line-height: 1.2; padding-top: .6em; }
 #write h3 { font-size: 1.3em; line-height: 1; padding-top: .6em; }
 #write h4, #write h5, #write h6 { font-size: 1em; }
-#write p, #write blockquote, #write ul, #write ol, #write dl, #write table, #write pre { margin-top: 16px; margin-bottom: 16px; }
+#write p, #write blockquote, #write ul, #write ol, #write dl, #write table, #write pre.md-fences { margin-top: 12px; margin-bottom: 12px; }
 #write ul, #write ol { padding-left: 2em; }
 #write li > p { margin-top: 0; margin-bottom: 0; }
 #write li > ul, #write li > ol { margin-top: 0; margin-bottom: 0; }
 a { color: #0066cc; text-decoration: none; }
 a:hover { text-decoration: underline; }
-#write blockquote { padding: 10px 10px 10px 16px; border-left: 2px solid #a8adbd; border-radius: 0 3px 3px 0; background: #f5f6f7; color: #5a5d63; }
+#write blockquote { padding: 10px 10px 10px 16px; border-left: 2px solid #a8adbd; border-radius: 0 3px 3px 0; background: #f4f7f9; color: #5a5d63; }
 #write blockquote > :first-child { margin-top: 0; }
 #write blockquote > :last-child { margin-bottom: 0; }
 #write hr { height: 1px; margin: 20px 0; border: 0; background: #dfe1e5; }
 #write table { width: 100%; border-collapse: collapse; border-spacing: 0; }
-#write table th, #write table td { padding: 6px 13px; border: 1px solid #dfe1e5; background: transparent; }
-#write table th { font-weight: bold; background: #f5f6f7; }
+#write table th, #write table td { padding: 6px 13px; border: 1px solid #94979e; background: transparent; }
+#write table th { font-weight: bold; }
 #write img { max-width: 100%; }
 #write code, #write tt, #write kbd { font: .9em var(--monospace); padding: .2em .4em; border-radius: 3px; background: #f0f1f2; }
-#write pre.md-fences { padding: 16px; border-radius: 3px; background: #f5f6f7; font: .85em/1.45 var(--monospace); }
+#write pre.md-fences { padding: 12px 16px; border-radius: 3px; background: #f4f7f9; font: 13px/1.35 var(--monospace); }
 #write pre.md-fences code { padding: 0; background: transparent; font-size: 100%; }
-.CodeMirror, .CodeMirror-scroll { background: #f5f6f7; color: #080808; font-family: var(--monospace); }
-.CodeMirror-gutters { background: #f5f6f7; border-right: 1px solid #dfe1e5; }
+#write .md-fences .CodeMirror, #write .md-fences .CodeMirror-scroll {
+  background: #f4f7f9; color: #080808; font: 13px/1.35 var(--monospace);
+}
+#write .md-fences .CodeMirror pre {
+  margin: 0; padding: 0 4px; font: inherit; line-height: 1.35;
+  background: transparent; border: 0;
+}
+#write .md-fences .CodeMirror-lines { padding: 0; }
+.CodeMirror-gutters { background: #f4f7f9; border-right: 1px solid #dfe1e5; }
 .CodeMirror-linenumber { color: #8c8c8c; }
 .cm-s-inner .cm-comment { color: #8c8c8c; }
 .cm-s-inner .cm-keyword, .cm-s-inner .cm-operator { color: #0033b3; }
