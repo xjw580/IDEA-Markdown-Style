@@ -12,7 +12,7 @@
   --select-text-bg-color: #c8ddff;
   --select-text-font-color: #1e1f22;
   --window-border: 1px solid #dfe1e5;
-  --md-char-color: #8c8c8c;
+  --md-char-color: #6e6e6e;
   --meta-content-color: #6c707e;
   --monospace: "JetBrains Mono", Consolas, "Liberation Mono", Menlo, monospace;
 }
@@ -61,8 +61,8 @@ a:hover { text-decoration: underline; }
 }
 #write .md-fences .CodeMirror-lines { padding: 0; }
 .CodeMirror-gutters { background: #f4f7f9; border-right: 1px solid #dfe1e5; }
-.CodeMirror-linenumber { color: #8c8c8c; }
-.cm-s-inner .cm-comment { color: #8c8c8c; }
+.CodeMirror-linenumber { color: #6e6e6e; }
+.cm-s-inner .cm-comment { color: #6e6e6e; }
 .cm-s-inner .cm-keyword, .cm-s-inner .cm-operator { color: #0033b3; }
 .cm-s-inner .cm-string, .cm-s-inner .cm-string-2 { color: #067d17; }
 .cm-s-inner .cm-number, .cm-s-inner .cm-atom { color: #1750eb; }
@@ -70,7 +70,7 @@ a:hover { text-decoration: underline; }
 .cm-s-inner .cm-variable, .cm-s-inner .cm-variable-2 { color: #080808; }
 .cm-s-inner .cm-type, .cm-s-inner .cm-tag { color: #0033b3; }
 .cm-s-inner .cm-attribute { color: #00627a; }
-.cm-s-inner .cm-meta { color: #9e880d; }
+.cm-s-inner .cm-meta { color: #806e0b; }
 .cm-s-inner .cm-error { color: #c5221f; background: transparent; }
 #typora-sidebar { background: var(--side-bar-bg-color); color: var(--text-color); border-right: 1px solid #dfe1e5; }
 .file-list-item.active, .outline-item-active { background: var(--active-file-bg-color); }
